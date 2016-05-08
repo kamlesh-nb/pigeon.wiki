@@ -16,14 +16,14 @@ public:
     app(){};
     ~app(){};
 
-    /*register all your api handlers here in the below function*/
+    /*register all the api handlers here in the below function*/
     void register_handlers(){
 
         http_handlers::instance()->add("/api/hello", new hello());
 
     }
 
-    /*register all your api handlers here in the below function*/
+    /*register all the http filters here in the below function*/
     void register_filters(){
         
         http_filters::instance()->add("intercept", new request_interceptor());
