@@ -17,8 +17,7 @@ public:
 	void put(http_context*);
 	void del(http_context*);
 	
-	hello();
-	~hello();
+	virtual ~hello();
 	
 };
 
