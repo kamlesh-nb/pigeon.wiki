@@ -7,6 +7,7 @@ This C++ source will act as an entry point to you application.
 #include <http_handlers.h>
 #include <http_filters.h>
 #include "hello.h"
+#include "file_upload_handler.h"
 #include "request_interceptor.h"
 
 using namespace pigeon;
@@ -21,6 +22,7 @@ public:
     void register_handlers(){
 
         http_handlers::instance()->add("/api/hello", new hello());
+        http_handlers::instance()->add("/api/fileupload", new file_upload_handler());
 
     }
 
