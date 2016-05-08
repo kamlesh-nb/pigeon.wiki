@@ -37,15 +37,12 @@ void hello::get(http_context* context){
 }
 
 void hello::post(http_context* context){
-
 }
 
 void hello::put(http_context* context){
-
 }
 
 void hello::del(http_context* context){
-
 }
 ```
  
