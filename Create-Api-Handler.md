@@ -1,6 +1,6 @@
-####Api handlers can be created by inhereting the http_handler_base class
+Api handlers can be created by inheriting the http_handler_base class, all the data related to the query string parameters and the custom headers can be access from the http_request object exposed from http_context object context passed to each of the web api function.
 
-###hello.h
+**hello.h**
 
 ```c++
 #include <http_context.h>
@@ -23,7 +23,7 @@ public:
 };
 
 ```
-###hello.cpp
+**hello.cpp**
 
 ```c++
 #include "hello.h"
@@ -50,5 +50,4 @@ void hello::del(http_context* context){
 
 }
 ```
-
-####All the Web Api functions can be implemented as required. 
+ 
