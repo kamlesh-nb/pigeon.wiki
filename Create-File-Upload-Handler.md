@@ -31,17 +31,12 @@ using namespace std;
 
 
 file_upload_handler::~file_upload_handler() {
-
 }
 
 void file_upload_handler::get(http_context *context) {
-
-   
-
 }
 
 void file_upload_handler::put(http_context *context) {
-
 }
 
 void file_upload_handler::post(http_context *context) {
@@ -70,7 +65,6 @@ void file_upload_handler::post(http_context *context) {
 }
 
 void file_upload_handler::del(http_context *context) {
-
 }
 ```
 
