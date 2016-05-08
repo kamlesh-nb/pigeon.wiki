@@ -1,6 +1,6 @@
-Api handlers can be created by inhereting the http_handler_base class
+####Api handlers can be created by inhereting the http_handler_base class
 
-hello.h
+###hello.h
 
 ```c++
 #include <http_context.h>
@@ -23,7 +23,7 @@ public:
 };
 
 ```
-hello.cpp
+###hello.cpp
 
 ```c++
 #include "hello.h"
@@ -51,4 +51,4 @@ void hello::del(http_context* context){
 }
 ```
 
-All the Web Api functions can be implemented as required. 
+####All the Web Api functions can be implemented as required. 
