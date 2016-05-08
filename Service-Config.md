@@ -10,6 +10,7 @@ Following is the explanation for all the attributes of service.json file.
 * **ssl_key_file** - ignore
 * **document_root** - root of the folder which contains the static resources required for the app
 * **resource_location** - folder which contains the build files of the app for e.g. index.html, bundle.js bundle.css etc
+* **file_upload_location** - set default folder for saving uploaded files.
 * **default_page** - set default page for the app as name suggests
 * **api_route** - set the api route for the app, in below sample it is set as /api/, it is required to register and load the relevant api handler.
 * **db_conn_string** - database connections string
