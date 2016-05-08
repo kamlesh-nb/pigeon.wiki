@@ -2,7 +2,7 @@
 
 It is expected that all the headers that are required from the below libraries are installed on the machine.
 
-* libuz
+* libuv
 * http_parser
 * zlib
 
