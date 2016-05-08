@@ -1,14 +1,12 @@
+ `#include <http_server.h>
+#include <settings.h>
+#include <http_handlers.h>
+#include "../include/hello.h"
 
 
-> 
-include <http_server.h>
-include <settings.h>
-include <http_handlers.h>
-
-include "../include/hello.h"
-include "../include/poll_list_handler.h"
-include "../include/poll_handler.h"
-include "../include/opinion_handler.h"
+#include "../include/poll_list_handler.h"
+#include "../include/poll_handler.h"
+#include "../include/opinion_handler.h"
 
 using namespace pigeon;
 
@@ -42,8 +40,13 @@ public:
 	}		
 };
 
+ 
+
+
 int main() {
-    app a;
-    a.run();
-    return 0;
-}> 
+	app a;
+	a.run();
+	 
+	return 0;
+}
+`
