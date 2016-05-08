@@ -28,7 +28,6 @@ public:
 #include "hello.h"
 #include <string>
 
-hello::hello(){}
 hello::~hello(){}
 
 void hello::get(http_context* context){
