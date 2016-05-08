@@ -26,7 +26,7 @@ public:
     /*register all your api handlers here in the below function*/
     void register_filters(){
         
-        http_filters::instance()->add("intercept", new interceptor());
+        http_filters::instance()->add("intercept", new request_interceptor());
         
     }
 
