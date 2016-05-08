@@ -10,13 +10,9 @@ using namespace pigeon;
 class file_upload_handler : public http_handler_base {
 public:
     virtual ~file_upload_handler();
-
     void get(http_context *context);
-
     void put(http_context *context);
-
     void post(http_context *context);
-
     void del(http_context *context);
 };
 ```
