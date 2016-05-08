@@ -1,5 +1,5 @@
-The App Service can be configured creating service.json file in the folder where service executable is created.
-Following is the explanation for all the attributes of the service.json.
+The App Service can be configured by creating service.json file in the folder where service executable is created.
+Following is the explanation for all the attributes of service.json file.
 
 * **service_name** - Name of the app service
 * **worker_threads** - Number of worker threads for processing the requests, should be set with integer value.
