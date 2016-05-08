@@ -1,3 +1,4 @@
+```c++
 #include <http_server.h>
 #include <settings.h>
 #include <http_handlers.h>
@@ -49,3 +50,5 @@ int main() {
 	 
 	return 0;
 }
+
+```
