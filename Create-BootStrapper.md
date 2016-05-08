@@ -7,6 +7,7 @@ This C++ source will act as an entry point to you application.
 #include <http_handlers.h>
 #include <http_filters.h>
 #include "hello.h"
+#include "request_interceptor.h"
 
 using namespace pigeon;
 
