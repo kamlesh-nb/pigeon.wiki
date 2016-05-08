@@ -1,3 +1,6 @@
+This C++ source will act as an entry point to you application.
+
+
 ```c++
 #include <http_server.h>
 #include <settings.h>
