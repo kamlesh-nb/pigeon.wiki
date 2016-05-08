@@ -1,24 +1,24 @@
 The App Service can be configured creating service.json file in the folder where service executable is created.
 Following is the explanation for all the attributes of the service.json.
 
-* service_name - Name of the app service
-* worker_threads - Number of worker threads for processing the requests, should be set with integer value.
-* address & port - address & port on which you want app service to listen for requests
-* tcp_no_delay - Set true to enable Nagle's algorithm
-* use_ssl - ignore
-* ssl_cert_file - ignore
-* ssl_key_file - ignore
-* document_root - root of the folder which contains the static resources required for the app
-* resource_location - folder which contains the build files of the app for e.g. index.html, bundle.js bundle.css etc
-* default_page - set default page for the app as name suggests
-* api_route - set the api route for the app, in below sample it is set as /api/, it is required to register and load the relevant api handler.
-* db_conn_string - database connections string
-* log_location - location of the folder where log file should be created for writing logs
-* request_filters - names of the http filters for request, filter would be registered with same name in the App BootStrapper
-* response_filters - names of the http filters for response, filter would be registered with same name in the App BootStrapper
-* enable_cors - boolean value to indicate is cors headers has to be handled
-* cors_headers - configure set of cors headers
-* app_settings - custom app settings
+* **service_name** - Name of the app service
+* **worker_threads** - Number of worker threads for processing the requests, should be set with integer value.
+* **address** & **port** - address & port on which you want app service to listen for requests
+* **tcp_no_delay** - Set true to enable Nagle's algorithm
+* **use_ssl** - ignore
+* **ssl_cert_file** - ignore
+* **ssl_key_file** - ignore
+* **document_root** - root of the folder which contains the static resources required for the app
+* **resource_location** - folder which contains the build files of the app for e.g. index.html, bundle.js bundle.css etc
+* **default_page** - set default page for the app as name suggests
+* **api_route** - set the api route for the app, in below sample it is set as /api/, it is required to register and load the relevant api handler.
+* **db_conn_string** - database connections string
+* **log_location** - location of the folder where log file should be created for writing logs
+* **request_filters** - names of the http filters for request, filter would be registered with same name in the App BootStrapper
+* **response_filters** - names of the http filters for response, filter would be registered with same name in the App BootStrapper
+* **enable_cors** - boolean value to indicate is cors headers has to be handled
+* **cors_headers** - configure set of cors headers
+* **app_settings** - custom app settings
 
 ```javascript
 
