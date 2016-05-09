@@ -11,6 +11,7 @@ It is expected that all the headers that are required from the below libraries a
 * libuv
 * http_parser
 * zlib
+* rapidjson
 
 
 #### Building Pigeon on Linux
