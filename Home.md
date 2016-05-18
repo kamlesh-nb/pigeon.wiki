@@ -6,7 +6,7 @@ Follow below steps for building the pigeon.
 
 #### Dependencies
 
-It is expected that all the headers that are required from the below libraries are installed on the machine.
+It is expected that all the below required libraries are installed on the machine.
 
 * libuv
 * http_parser
